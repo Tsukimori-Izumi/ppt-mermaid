@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<title>Mermaid for PPT</title>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<script src="mermaid.min.js"></script>
+<style>
+body{font-family:"Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif;margin:10px;color:#222;background:#fff}
+h1{font-size:15px;margin:0 0 8px;color:#1f3a5f}
+textarea{width:100%;height:220px;font-family:Consolas,monospace;font-size:13px;padding:8px;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
+#preview{border:1px solid #ddd;border-radius:6px;padding:10px;margin-top:8px;overflow:auto;background:#fff}
+#preview svg{max-width:100%;height:auto}
+button{background:#1f3a5f;color:#fff;border:0;border-radius:6px;padding:9px 12px;font-size:13px;cursor:pointer;margin:8px 6px 0 0}
+button.sub{background:#5a6b82}
+#status{font-size:12px;color:#555;margin-top:8px;white-space:pre-wrap}
+#err{font-size:12px;color:#b00020;white-space:pre-wrap;margin-top:6px}
+select{font-size:13px;padding:6px;border-radius:6px;margin-top:8px}
+</style>
+</head>
+<body>
+<h1>Mermaid for PPT（テスト版 0.1）</h1>
+<select id="sample">
+<option value="flow">サンプル：フローチャート（日本語）</option>
+<option value="seq">サンプル：シーケンス図</option>
+<option value="lr">サンプル：横フロー</option>
+</select>
+<textarea id="code"></textarea>
+<div>
+<button id="btnInsert">スライドに挿入（PNG）</button>
+<button id="btnPng" class="sub">PNGを保存</button>
+</div>
+<div id="preview"></div>
+<div id="status"></div>
+<div id="err"></div>
+<script src="taskpane.js"></script>
+</body>
+</html>
