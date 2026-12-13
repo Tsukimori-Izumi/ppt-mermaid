@@ -6,8 +6,8 @@
   <DefaultLocale>ja-JP</DefaultLocale>
   <DisplayName DefaultValue="Mermaid for PPT"/>
   <Description DefaultValue="Write Mermaid code and insert the rendered diagram into a PowerPoint slide."/>
-  <IconUrl DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/icon-80.png"/>
+  <IconUrl DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/14220040-af2e-4f71-8bcd-cb0dd0345841.webp"/>
+  <HighResolutionIconUrl DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/d8abab9d-eb80-4a04-894e-a22427901e37.webp"/>
   <SupportUrl DefaultValue="https://github.com/Tsukimori-Izumi/ppt-mermaid"/>
   <AppDomains>
     <AppDomain>https://tsukimori-izumi.github.io</AppDomain>
@@ -67,9 +67,9 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16x16" DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/icon-32.png"/>
-        <bt:Image id="Icon.32x32" DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/icon-32.png"/>
-        <bt:Image id="Icon.80x80" DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/icon-80.png"/>
+        <bt:Image id="Icon.16x16" DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/14220040-af2e-4f71-8bcd-cb0dd0345841.webp"/>
+        <bt:Image id="Icon.32x32" DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/14220040-af2e-4f71-8bcd-cb0dd0345841.webp"/>
+        <bt:Image id="Icon.80x80" DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/d8abab9d-eb80-4a04-894e-a22427901e37.webp"/>
       </bt:Images>
       <bt:Urls>
         <bt:Url id="Commands.Url" DefaultValue="https://tsukimori-izumi.github.io/ppt-mermaid/taskpane.html"/>
